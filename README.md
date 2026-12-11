@@ -2,7 +2,7 @@
 
 A small Flask site that lists cafes that are good for working: coffee, wifi and power-socket ratings, opening hours and a map link for each.
 
-**Live demo:** https://cafe-wifi-finder.vercel.app
+**Live demo:** https://cafe-wifi-finder-enoch.vercel.app/cafes
 
 The hosted demo is read-only, because Vercel's file system can't be written to. Run it locally to add your own cafes through the form.
 
